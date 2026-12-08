@@ -1,0 +1,6 @@
+{
+  "name": "English App",
+  "description": "Comprehensive, beginner-friendly English grammar and speaking app covering Foundation topics and Core Tenses with formulas, charts, and daily examples in English and Hinglish.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
